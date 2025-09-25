@@ -1,0 +1,30 @@
+name: evo-amr
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch>=2.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  - numpy
+  - pandas
+  - h5py
+  - biopython
+  - transformers>=4.30.0
+  - scikit-learn
+  - joblib
+  - tqdm
+  - pyyaml
+  - jupyter
+  - matplotlib
+  - seaborn
+  - pip
+  - pip:
+    - flash-attn>=2.0.0
+    - einops
+    - accelerate
+    - huggingface-hub
